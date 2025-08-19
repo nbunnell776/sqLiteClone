@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/nb0x0308/dev/sqLiteClone/db'
+relocations:     []
+...
